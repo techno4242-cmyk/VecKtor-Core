@@ -1,0 +1,8 @@
+*.gguf
+*.safetensors
+*.dll
+*.exe
+*.log
+*.sqlite*
+.env*
+**/__pycache__/
