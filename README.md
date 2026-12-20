@@ -10,9 +10,15 @@
 
 [Direct GGUF download](https://huggingface.co/VecKtor-AI/VecKtor-Core-Cycle3-GGUF/resolve/bfb8b20b8efd2966d54af4e51ba3d2bb3a1bc3b7/vecktor-core-28b-v3-cycle3.gguf?download=true) · [Official Hugging Face model card](https://huggingface.co/VecKtor-AI/VecKtor-Core-Cycle3-GGUF) · [SHA-256 manifest](https://huggingface.co/VecKtor-AI/VecKtor-Core-Cycle3-GGUF/blob/bfb8b20b8efd2966d54af4e51ba3d2bb3a1bc3b7/SHA256SUMS.txt)
 
+[![⬇ DOWNLOAD VECKTOR ENGINE V8 — FREE](assets/download-engine-v8.svg)](https://github.com/techno4242-cmyk/VecKtor-Core/releases/download/engine-v8.0.0-community-preview/VecKtor-Engine-V8-BALANCED-win-x64-amd-preview.zip)
+
+**Windows x64 Portable · 22.3 MiB · AMD Vulkan RDNA4 · MIT + Apache 2.0 (OpenSSL) · No Llama Chat · Free download.**
+
+[Direct Engine V8 download](https://github.com/techno4242-cmyk/VecKtor-Core/releases/download/engine-v8.0.0-community-preview/VecKtor-Engine-V8-BALANCED-win-x64-amd-preview.zip) · [Pre-release notes (`engine-v8.0.0-community-preview`)](https://github.com/techno4242-cmyk/VecKtor-Core/releases/tag/engine-v8.0.0-community-preview) · [Engine SHA-256](https://github.com/techno4242-cmyk/VecKtor-Core/releases/download/engine-v8.0.0-community-preview/VecKtor-Engine-V8-BALANCED-win-x64-amd-preview.zip.sha256)
+
 VecKtor-Core is an independent derivative of [Gemma 4 26B A4B IT](https://huggingface.co/google/gemma-4-26B-A4B-it), originally developed by Google DeepMind. Jean-Pierre Granger developed the documented model adaptations and separate inference optimizations. The quantization lineage credits Unsloth. We thank the Google DeepMind, Unsloth, llama.cpp and ggml contributors. This project is not affiliated with, sponsored by, or endorsed by Google, Google DeepMind or Unsloth.
 
-Only the GGUF is distributed, via Hugging Face. VecKtor V8 BALANCED, the LoRA, Llama Chat, and VecKtor OS are not included.
+The GGUF is distributed via Hugging Face and the standalone portable **VecKtor Engine V8 BALANCED — AMD Community Preview** is distributed via GitHub Releases. The private LoRA, Llama Chat WebUI, and VecKtor OS are not included.
 
 ## Measured performance without LoRA
 

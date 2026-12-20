@@ -10,9 +10,15 @@
 
 [Téléchargement direct du GGUF](https://huggingface.co/VecKtor-AI/VecKtor-Core-Cycle3-GGUF/resolve/bfb8b20b8efd2966d54af4e51ba3d2bb3a1bc3b7/vecktor-core-28b-v3-cycle3.gguf?download=true) · [Fiche officielle Hugging Face](https://huggingface.co/VecKtor-AI/VecKtor-Core-Cycle3-GGUF) · [Manifeste SHA-256](https://huggingface.co/VecKtor-AI/VecKtor-Core-Cycle3-GGUF/blob/bfb8b20b8efd2966d54af4e51ba3d2bb3a1bc3b7/SHA256SUMS.txt)
 
+[![⬇ TÉLÉCHARGER MOTEUR VECKTOR V8 — GRATUIT](assets/download-engine-v8-fr.svg)](https://github.com/techno4242-cmyk/VecKtor-Core/releases/download/engine-v8.0.0-community-preview/VecKtor-Engine-V8-BALANCED-win-x64-amd-preview.zip)
+
+**Windows x64 Portable · 22,3 Mio · AMD Vulkan RDNA4 · MIT + Apache 2.0 (OpenSSL) · Sans Llama Chat · Téléchargement gratuit.**
+
+[Téléchargement direct du moteur V8](https://github.com/techno4242-cmyk/VecKtor-Core/releases/download/engine-v8.0.0-community-preview/VecKtor-Engine-V8-BALANCED-win-x64-amd-preview.zip) · [Notes de préversion (`engine-v8.0.0-community-preview`)](https://github.com/techno4242-cmyk/VecKtor-Core/releases/tag/engine-v8.0.0-community-preview) · [Empreinte SHA-256](https://github.com/techno4242-cmyk/VecKtor-Core/releases/download/engine-v8.0.0-community-preview/VecKtor-Engine-V8-BALANCED-win-x64-amd-preview.zip.sha256)
+
 VecKtor-Core est un dérivé indépendant de [Gemma 4 26B A4B IT](https://huggingface.co/google/gemma-4-26B-A4B-it), créé par Google DeepMind. Jean-Pierre Granger a réalisé les adaptations documentées du modèle et, séparément, les optimisations du moteur. La chaîne de quantification crédite Unsloth. Merci aux contributeurs de Google DeepMind, Unsloth, llama.cpp et ggml. Le projet n’est ni affilié à Google, Google DeepMind ou Unsloth, ni sponsorisé ou approuvé par eux.
 
-Seul le GGUF est distribué, via Hugging Face. VecKtor V8 BALANCED, le LoRA, Llama Chat et VecKtor OS ne sont pas inclus.
+Le GGUF est distribué via Hugging Face et le moteur autonome portable **VecKtor Engine V8 BALANCED — AMD Community Preview** est distribué via GitHub Releases. Le LoRA privé, l’interface Llama Chat et VecKtor OS ne sont pas inclus.
 
 ## Performances mesurées sans LoRA
 
